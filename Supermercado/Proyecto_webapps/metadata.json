@@ -1,0 +1,8 @@
+{
+  "name": "Supermercado Digital",
+  "description": "Plataforma web interactiva de simulación y gestión integral de un supermercado para la asignatura Avance Tecnológico (Demostración Escolar).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
